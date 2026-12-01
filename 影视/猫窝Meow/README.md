@@ -11,8 +11,8 @@ TV 端基于 Android WebView + 端内 JVM 宿主，可直接导入 FongMi / TVBo
 
 ## 下载地址
 
-> 当前版本 **v1.3.8**，到 Releases 页面下载 **MeowTV_02_tv_1.3.8.apk**（Android TV，需 Android 6.0+）：
-> **https://github.com/upchr/meow/releases/tag/release-v1.3.8**
+> 最新版本请到 Releases 页面下载 **meow-TV-\*.apk**（Android TV，需 Android 6.0+）：
+> **https://github.com/upchr/meow/releases/latest**
 
 ## 来源与安全性说明
 
