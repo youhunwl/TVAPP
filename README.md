@@ -191,6 +191,7 @@
  https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u   # IPTV IPv6
  https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u # myIPTV IPv4
  https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u # myIPTV IPv6
+ https://freetv.us.ci/live.m3u # FreeTV
 
 纯 IPv4 源：
  https://live.zbds.top/tv/iptv4.txt # 自动扫描直播源 IPTV4
