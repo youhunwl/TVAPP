@@ -127,7 +127,7 @@
 | TG音乐台 | v7.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/TG音乐台-TV7.0本地版-游魂网络.apk) | 🟢 | TVBox壳本地版内置10万+音乐/MV资源 |
 | Myyy | v2.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/Myyy_TV端2.0.0.apk) | 🟢 | 电视版的多源音乐播放器 |
 | BT | v0.9.44 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/BT) | 🟢 | 第三方 哔哩哔哩 TV 客户端，面向安卓电视 / 盒子，主打纯净无广告、大屏优化、功能丰富。支持 Android 4.4 及以上系统。 |
-| i短剧 | v1.0.28 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/i短剧) | 🟢 | **i短剧** 是一款面向 **iOS / iPadOS（16.0+）**、**Android（8.0+ / 平板）** 与 **PC 桌面端（macOS / Windows，Rust + Flutter）** 的跨端**播放与阅读框架**。 |
+| i短剧 | v1.0.36 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/i短剧) | 🟢 | **i短剧** 是一款面向 **iOS / iPadOS（16.0+）**、**Android（8.0+ / 平板）** 与 **PC 桌面端（macOS / Windows，Rust + Flutter）** 的跨端**播放与阅读框架**。 |
 | 红果TV | v0.16.36 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/红果TV) | 🟢 | 非官方红果短剧电视客户端。支持红果扫码登录收藏记录同步、云端历史续播等等。 |
 
 ### 运动健身
