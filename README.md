@@ -32,7 +32,7 @@
 | 及时雨影视 | v1.0.8 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/JSYBOX-release-1.0.8.apk) | 🟢 |  | 同小苹果TV作者，在其基础上新增缓存下载功能，对各种源的资源能播即能缓存下载 |
 | 好好看TV版 | v1.2.1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/好好看/好好看TV版1.2.1-Android6.0以上.apk) | 🟢 |  | 网飞猫同一系列，纯净无广告。汇集了Netflix、电影、短剧、剧集、动漫、综艺等资源，各大平台资源同步更新，内置多条超清、蓝光、优质等线路，支持投屏、影评等功能 |
 | [小猫影视](https://github.com/waifu-project/movie) | v2.6.0-1 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/小猫影视) | 🟢 |  | 小猫影视是一款全平台(Android、Windows、Macos、iOS、Linux)的影视播放器, 支持 VOD/JS 扩展源。 |
-| [Cinetry](https://github.com/gstory0404/Cinetry) | v0.8.5 | [下载](/影视/Cinetry/README.md) | 🟢 |  | Cinetry 是一款专为影音爱好者打造的本地客户端播放器，全平台覆盖 |
+| [Cinetry](https://github.com/gstory0404/Cinetry) | v0.8.6 | [下载](/影视/Cinetry/README.md) | 🟢 |  | Cinetry 是一款专为影音爱好者打造的本地客户端播放器，全平台覆盖 |
 | [uz影视](https://github.com/YYDS678/uzVideo) | v1.6.76 | [下载](/影视/uz影视/README.md) | 🟢 |  | 追剧、直播、无广、投屏、免费。 **iOS & Android & Win & Mac** |
 | [XMBOX](https://github.com/Tosencen/XMBOX) | v3.1.7 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/影视/XMBOX) | 🟢 | 🟢 | 一个操作方便、界面简洁的Android视频播放器盒子，需自行添源，支持TV和手机双平台。 |
 | [猫窝Meow](https://github.com/upchr/meow) | v1.3.8 | [下载](/影视/猫窝Meow/README.md) | 🟢 | 🟢 | 开源跨端影视客户端宿主，手机/电脑/电视/NAS 同源同进度，支持弹幕/直播/片库；TV 端可导入 CatVod/Fongmi/TVBox 源包与 JS/PY 扩展源，需自行导入配置 |
