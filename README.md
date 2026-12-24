@@ -160,7 +160,7 @@
 | ES文件浏览器 | v4.4.3.9 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/实用工具/ES文件浏览器4.4.3.9会员版-frolickof.apk) | 🟢 | 解锁所有付费VIP会员特权、免广告，登录既是永久 VIP |
 | 电视屏幕大师 | v2.3.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/实用工具/电视屏幕大师_2.3.0.apk) | 🟢 | 一款用于电视全面检测屏幕的软件，拥有清晰度测试、灰度测试、色彩测试、坏点测试等功能。 |
 | 欢视助手 | v1.0.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/实用工具/欢视助手_1.0.0.apk) | 🟢 | 和野草助手一样是一款可以方便用户快捷的在电视端安装应用的应用工具，可以访问：[https://zhushou.huan.tv](https://zhushou.huan.tv) 上传应用，也可以在微信小程序**欢视助手**上传分享。 |
-| [GenTV 桌面](https://github.com/Elaine-Lynn/GenTV) | v3.7.37 | [下载与截图](/实用工具/GenTV/README.md) | 🟢 | Android TV 桌面，支持常用应用排序、动态壁纸、时钟屏保和桌面扩展。Android 4.2+。 |
+| [GenTV 桌面](https://github.com/Elaine-Lynn/GenTV) | v3.7.37 | [下载](/实用工具/GenTV/README.md) | 🟢 | Android TV 桌面，支持常用应用排序、动态壁纸、时钟屏保和桌面扩展。Android 4.2+。 |
 
 > 持续更新中...（`...updating`）
 
