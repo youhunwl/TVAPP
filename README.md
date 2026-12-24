@@ -162,6 +162,7 @@
 | 欢视助手 | v1.0.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/实用工具/欢视助手_1.0.0.apk) | 🟢 | 和野草助手一样是一款可以方便用户快捷的在电视端安装应用的应用工具，可以访问：[https://zhushou.huan.tv](https://zhushou.huan.tv) 上传应用，也可以在微信小程序**欢视助手**上传分享。 |
 | [GenTV 桌面](https://github.com/Elaine-Lynn/GenTV) | v3.7.37 | [下载与截图](/实用工具/GenTV/README.md) | 🟢 | Android TV 桌面，支持常用应用排序、动态壁纸、时钟屏保和桌面扩展。Android 4.2+。 |
 | [TVBee 助手](https://github.com/aitvbee/tvbee-sender) | v1.1.0 | [下载与截图](/实用工具/TVBee助手/README.md) | 🟢 | 电视装机工具，支持拼音首字母查找、四位口令装机、六位码远程推送和本地 APK 管理。Android 4.4+。 |
+| [TVBee 商店](https://github.com/aitvbee/tvbee-store) | v1.5.0 | [下载与截图](/实用工具/TVBee商店/README.md) | 🟢 | 电视端应用商店，可按榜单、分类和专题查找应用，查看详情和管理已装应用。安装后显示为「TVBee市场」。Android 8.0+。 |
 
 > 持续更新中...（`...updating`）
 
