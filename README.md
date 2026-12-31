@@ -122,7 +122,7 @@
 | 七星戏曲 | v1.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/七星戏曲1.0.apk) | 🟢 | 熟悉的box应用风格，七星影城天哥的作品。真·免费无套路！不用充会员，不用看广告，点开就能看全场！ |
 | 云视听快TV | v3.9.1.2010 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/云视听快TV_3.9.1.apk) | 🟢 | 快手的TV版，去除更新升级无付费内容的老版本，对比新版只是删除了几个付费的栏目！ |
 | 魔音MORIN | v3.7.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/魔音MORIN-3.7.0去广告激活版.apk) | 🟢 | 音乐播放器、无损音乐下载工具，去广告解锁VIP会员精简版 |
-| 音悦 | v3.4.5 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/音悦3.4.5.apk) | 🟢 | 音乐播放器、无损音乐下载工具，支持自定义音乐源 |
+| 音悦 | v3.4.8 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/音悦3.4.8.apk) | 🟢 | 音乐播放器、无损音乐下载工具，支持自定义音乐源 |
 | 茉莉音乐 | v1.0.2 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/茉莉音乐1.0.2.apk) | 🟢 | 高级版，全网音乐免费听与下载 |
 | TG音乐台 | v7.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/TG音乐台-TV7.0本地版-游魂网络.apk) | 🟢 | TVBox壳本地版内置10万+音乐/MV资源 |
 | Myyy | v2.0 | [下载](https://github.com/youhunwl/TVAPP/raw/refs/heads/main/娱乐应用/Myyy_TV端2.0.0.apk) | 🟢 | 电视版的多源音乐播放器 |
